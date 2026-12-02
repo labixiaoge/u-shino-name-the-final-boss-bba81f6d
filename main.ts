@@ -13,6 +13,7 @@
 // /output/entry.txt, deterministically, on every run.
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// One word, seven letters — a verdict, not a name.
 const NAME = "Quietus";
 
 mkdirSync("/output", { recursive: true });
